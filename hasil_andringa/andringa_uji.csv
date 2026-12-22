@@ -1,0 +1,17 @@
+﻿pola_beban,variabel,uji,n,statistik,p
+constant,daya_rapl_w,Spearman (pengguna vs variabel; semua tingkat),15,0.3709704134011871,0.17342182847265075
+constant,daya_rapl_w,Spearman (pengguna vs variabel; tanpa 0 pengguna),12,-0.23750843439814176,0.45729586926772486
+constant,daya_rapl_w,Kruskal-Wallis (antar tingkat pengguna),15,9.200000000000003,0.056290280169947984
+constant,resp_rata_ms,Spearman (pengguna vs variabel; semua tingkat),12,0.9716254134469436,1.3811738967574587e-07
+constant,resp_rata_ms,Spearman (pengguna vs variabel; tanpa 0 pengguna),12,0.9716254134469436,1.3811738967574587e-07
+constant,resp_rata_ms,Kruskal-Wallis (antar tingkat pengguna),12,10.384615384615387,0.015564397458593152
+constant,resp_p95_ms,Spearman (pengguna vs variabel; semua tingkat),12,0.9767617950351472,5.132964290827176e-08
+constant,resp_p95_ms,Spearman (pengguna vs variabel; tanpa 0 pengguna),12,0.9767617950351472,5.132964290827176e-08
+constant,resp_p95_ms,Kruskal-Wallis (antar tingkat pengguna),12,10.494699646643111,0.014796895633214072
+constant,tingkat_gagal_pct,Spearman (pengguna vs variabel; semua tingkat),12,0.9068503858838141,4.7153142710156186e-05
+constant,tingkat_gagal_pct,Spearman (pengguna vs variabel; tanpa 0 pengguna),12,0.9068503858838141,4.7153142710156186e-05
+constant,tingkat_gagal_pct,Kruskal-Wallis (antar tingkat pengguna),12,9.461538461538467,0.023744066476719852
+constant,daya_rapl_w,"perubahan vs 0 pengguna (%), pengguna=50",3,136.5708193605197,
+constant,daya_rapl_w,"perubahan vs 0 pengguna (%), pengguna=100",3,147.103549472082,
+constant,daya_rapl_w,"perubahan vs 0 pengguna (%), pengguna=200",3,144.21356924642726,
+constant,daya_rapl_w,"perubahan vs 0 pengguna (%), pengguna=400",3,129.83496939809237,

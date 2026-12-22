@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/jtl/
+hasil_docarmo/docarmo_bersih.csv

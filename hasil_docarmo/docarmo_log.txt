@@ -1,0 +1,6 @@
+baris awal: 1609463; kolom: ['Vm_Number', 'CPUaffinity', 'LoadLocation', 'LoadType', 'Frequency', 'Driver', 'VirtType', 'CPU_HS_USAGE', 'CPU_HR_USAGE', 'RTT_ping']
+duplikat tidak dibuang: nilai RTT/CPU yang sama pada konfigurasi yang sama adalah sampel sah (RTT dibulatkan 3 desimal)
+RTT kosong/negatif dibuang: 0
+pencilan ekstrem RTT ditandai: 41567 (tidak dibuang; median/P95 tahan pencilan)
+KVM dibatasi pada driver VirtIO (paling umum)
+konfigurasi: 1621; pasangan KVM-Docker: 162

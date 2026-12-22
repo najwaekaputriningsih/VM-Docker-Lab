@@ -1,0 +1,138 @@
+Jumlah berkas: 830
+Jenis berkas: json=783, html=15, csv=15, ipynb=11, txt=5, md=1
+
+== 60 berkas pertama (nama | ukuran byte) ==
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_ads_ad_requests_total.json | 4858
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_currency_counter_total.json | 5674
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_frontend_requests_total.json | 96514
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_payment_transactions_total.json | 3763
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_recommendations_counter_total.json | 2076
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/container_blkio_device_usage_total.json | 2308318
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/container_cpu_usage_seconds_total.json | 1542961
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/container_cpu_user_seconds_total.json | 1526217
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/container_fs_reads_bytes_total.json | 1029777
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/container_fs_writes_bytes_total.json | 934319
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/container_memory_rss.json | 1437680
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_container_bpf_cpu_time_ms_total.json | 1404681
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_container_core_joules_total.json | 1492463
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_container_dram_joules_total.json | 1481804
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_container_joules_total.json | 2847279
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_container_package_joules_total.json | 1493337
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_node_core_joules_total.json | 65762
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_node_dram_joules_total.json | 63772
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/kepler_node_package_joules_total.json | 65795
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_cpu_scaling_frequency_hertz.json | 140223
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_cpu_seconds_total.json | 1978021
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_disk_read_time_seconds_total.json | 332577
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_disk_write_time_seconds_total.json | 289897
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_hwmon_temp_celsius.json | 136423
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_load1.json | 85685
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_load15.json | 85963
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_load5.json | 85958
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_memory_Active_bytes.json | 103848
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_memory_Committed_AS_bytes.json | 107196
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_rapl_core_joules_total.json | 38347
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_rapl_dram_joules_total.json | 38052
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_rapl_package_joules_total.json | 38506
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_rapl_psys_joules_total.json | 38415
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/power_consumption.json | 65163
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/scaph_host_power_microwatts.json | 33369
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/scaph_process_cpu_usage_percentage.json | 8099812
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/scaph_process_memory_bytes.json | 8918580
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/scaph_process_power_consumption_microwatts.json | 8389025
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/app_ads_ad_requests_total.json | 69
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/app_currency_counter_total.json | 69
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/app_frontend_requests_total.json | 4591
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/app_payment_transactions_total.json | 69
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/app_recommendations_counter_total.json | 69
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/container_blkio_device_usage_total.json | 2732671
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/container_cpu_usage_seconds_total.json | 1494381
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/container_cpu_user_seconds_total.json | 1483195
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/container_fs_reads_bytes_total.json | 1294768
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/container_fs_writes_bytes_total.json | 1091085
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/container_memory_rss.json | 1439223
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_container_bpf_cpu_time_ms_total.json | 642918
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_container_core_joules_total.json | 647444
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_container_dram_joules_total.json | 647444
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_container_joules_total.json | 1283287
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_container_package_joules_total.json | 647882
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_node_core_joules_total.json | 47372
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_node_dram_joules_total.json | 47395
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/kepler_node_package_joules_total.json | 47428
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/node_cpu_scaling_frequency_hertz.json | 140891
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/node_cpu_seconds_total.json | 1876946
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_2/node_disk_read_time_seconds_total.json | 320292
+
+== Folder tingkat atas (jumlah berkas) ==
+Understanding the Energy Consumption of Cloud-native Software Systems v4/constant | 594
+Understanding the Energy Consumption of Cloud-native Software Systems v4/linear | 120
+Understanding the Energy Consumption of Cloud-native Software Systems v4/direct | 102
+Understanding the Energy Consumption of Cloud-native Software Systems v4/scripts | 12
+Understanding the Energy Consumption of Cloud-native Software Systems v4/experiments_log.txt | 1
+Understanding the Energy Consumption of Cloud-native Software Systems v4/README.md | 1
+
+== Contoh isi (maks. 3 berkas JSON, 2 CSV/teks) ==
+
+--- Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_ads_ad_requests_total.json (4858 byte) ---
+{
+ "status": "'success'",
+ "data": {
+  "resultType": "'matrix'",
+  "result": [
+   {
+    "metric": "...",
+    "values": "..."
+   }
+  ]
+ }
+}
+
+--- Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_currency_counter_total.json (5674 byte) ---
+{
+ "status": "'success'",
+ "data": {
+  "resultType": "'matrix'",
+  "result": [
+   {
+    "metric": "...",
+    "values": "..."
+   }
+  ]
+ }
+}
+
+--- Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/app_frontend_requests_total.json (96514 byte) ---
+{
+ "status": "'success'",
+ "data": {
+  "resultType": "'matrix'",
+  "result": [
+   {
+    "metric": "...",
+    "values": "..."
+   }
+  ]
+ }
+}
+
+--- Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/50_users_round_1/requests_1714651035.3787663.csv (6662 byte), awal berkas ---
+Type,Name,Request Count,Failure Count,Median Response Time,Average Response Time,Min Response Time,Max Response Time,Average Content Size,Requests/s,Failures/s,50%,66%,75%,80%,90%,95%,98%,99%,99.9%,99.99%,100%
+GET,/,352,0,85,134.3738062641881,13.572793001003447,1082.6155220001965,75517.0,0.18533477122185618,0.0,85,140,180,190,310,440,500,520,1100,1100,1100
+GET,/api/cart,794,0,67,112.97232031357184,12.768471000526915,1611.4823910011182,24.0,0.41805627372202786,0.0,68,110,140,170,250,330,490,580,1600,1600,1600
+POST,/api/cart,1625,0,110.0,157.33082064798378,17.984460999286966,2279.3165080001927,112.56061538461539,0.8555937591918077,0.0,110,160,200,220,330,430,520,620,1600,2300,2300
+POST,/api/checkout,546,0,640.0,721.6228769084443,76.87092799824313,6202.801674000511,646.7271062271062,0.2874795030884474,0.0,640,800,890,940,1300,1600,4500,5300,6200,6200,6200
+GET,/api/data/,123,10,140.0,199.37851129275887,38.52652600107831,689.2699279997032,185.3739837398374,0.06476186608036452,0.005265192364257278,140,220,310,350,410,500,660,690,690,690,690
+GET,/api/data/?contextKeys=accessories,106,5,140.0,181.7327930660916,35.57099499812466,941.7573600003379,289.6981132075472,0.055811039061127145,0.002632596182128639,150,190,240,270,380,470,530,750,940,940,940
+GET,/api/data/?contextKeys=assembly,130,12,140.0,186.65716880777137,36.169060000247555,1102.483487000427,82.72307692307692,0.06844750073534461,0.006318230837108734,150,180,230,270,420,490,880,880,1100,1100,1100
+GET,/api/data/?contex
+
+--- Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/50_users_round_2/requests_1715776747.8171532.csv (6472 byte), awal berkas ---
+Type,Name,Request Count,Failure Count,Median Response Time,Average Response Time,Min Response Time,Max Response Time,Average Content Size,Requests/s,Failures/s,50%,66%,75%,80%,90%,95%,98%,99%,99.9%,99.99%,100%
+GET,/,308,0,64,100.710878487007,13.213368998549413,702.5250059996324,75517.0,0.15667728382244533,0.0,64,94,120,150,250,300,360,400,700,700,700
+GET,/api/cart,925,0,47,77.81859629078001,10.313650000171037,1054.5246200017573,24.0,0.470540543947279,0.0,47,66,88,110,170,250,300,400,1100,1100,1100
+POST,/api/cart,1847,0,68,104.37731338123325,9.987523000745568,1071.314511998935,118.52463454250136,0.939555010454729,0.0,68,99,130,150,230,310,440,530,880,1100,1100
+POST,/api/checkout,595,0,550.0,640.1026867529158,75.47341399913421,6147.318512998027,804.5848739495798,0.3026720255660876,0.0,550,760,840,900,1200,1400,1800,5300,6100,6100,6100
+GET,/api/data/,146,16,96,142.9439475617335,25.934935998520814,668.077626000013,181.65068493150685,0.07426910207167864,0.00813907967908807,100,140,190,220,320,370,450,520,670,670,670
+GET,/api/data/?contextKeys=accessories,126,9,91,125.9829830553841,25.953650998417288,440.05911800195463,282.85714285714283,0.06409525247281854,0.004578232319487039,93,130,150,180,290,320,360,380,440,440,440
+GET,/api/data/?contextKeys=assembly,129,16,80,127.79947523291736,23.878934000094887,795.8199200002127,80.56589147286822,0.06562132991264756,0.00813907967908807,80,110,150,190,280,340,560,660,800,800,800
+GET,/api/data/?contextKeys=binoculars,123,16,92,140.123

@@ -1,0 +1,183 @@
+===== README.md (80 baris pertama) =====
+# Artifacts accompanying "Understanding the Energy Consumption of Cloud-native Software Systems"
+
+These artifacts contain the dataset generated in the paper "Understanding the Energy Consumption of Cloud-native Software Systems". The dataset contains resource utilisation, power consumption, estimated power consumption and load metrics for a cloud-native software system. The test setup is consists of 6 machines running an OpenStack cluster. This OpenStack cluster is running 12 virtual machines that are in turn hosting a Kubernetes cluster. Performance and (estimated) power consumption are measured on all levels of the system.
+
+The Bare-Metal (BM) and Virtual Machines (VM) are identified by their IP addresses. For BM the IP mapping is as follows:
+
+* 192.168.1.109 - i3-04
+* 192.168.1.110 - i3-02
+* 192.168.1.111 - i5-02
+* 192.168.1.112 - i3-01
+* 192.168.1.113 - i5-01
+* 192.168.1.114 - i5-04
+
+For VM the IP mapping is:
+
+* 192.168.1.190 - kubernetes-agent-7
+* 192.168.1.191 - kubernetes-agent-6
+* 192.168.1.192 - kubernetes-agent-10
+* 192.168.1.194 - kubernetes-master
+* 192.168.1.196 - kubernetes-agent-3
+* 192.168.1.197 - kubernetes-agent-1
+* 192.168.1.198 - kubernetes-agent-2
+* 192.168.1.201 - kubernetes-agent-4
+* 192.168.1.203 - kubernetes-agent-9
+* 192.168.1.204 - kubernetes-agent-5
+* 192.168.1.207 - kubernetes-agent-8
+* 192.168.1.209 - kubernetes-agent-11
+
+The VMs are deployed on the BMs as follows:
+
+* i3-01
+  * kubernetes-agent-2
+  * kubernetes-agent-8
+* i3-02
+  * kubernetes-agent-1
+  * kubernetes-agent-6
+* i3-04
+  * kubernetes-agent-10
+  * kubernetes-agent-11
+* i5-01
+  * kubernetes-agent-3
+  * kubernetes-agent-5
+* i5-02
+  * kubernetes-master
+  * kubernetes-agent-7
+* i5-04
+  * kubernetes-agent-4
+  * kubernetes-agent-9
+
+Note that the following BMs are excluded from the experiments as they have other roles in the cluster and do not run workloads:
+
+* i3-03 (Juju - deploying OpenStack on BM nodes)
+* i3-05 (ProxMox - external observability tools that do not run in the cluster)
+* i5-03 (MAAS - provisioning of BM nodes)
+
+# Data Sets
+
+The artifacts consists of 3 separate data sets: `constant`, `direct` and `linear`, corresponding to the respective load profile applied to the SUT as discussed in the paper. Each data set contains the same metrics, but the system is put under a different load.
+
+Every experiment is repeated 3 times. All 3 repetitions are included in the data set. The data is collected using Prometheus and stored in JSON files. The paper refers to the first iteration for visualisations that only show a single iteration.
+
+For the `constant` and `linear` data sets, load is applied by deploying the "OpenTelemetry demo application", and sending automated user requests to the application. For the `direct` dataset, this application is not used and instead Kubernetes pods are created that apply a constant load to the cluster.
+
+The timestamps of the experiments are as follows:
+
+| Run                  | Iteration | Start               | End                 |
+|----------------------|-----------|---------------------|---------------------|
+| Constant - 0 users   | 1         | 02-05-2024 10:08    | 02-05-2024 10:52    |
+|                      | 2         | 06-05-2024 13:20    | 06-05-2024 13:58    |
+|                      | 3         | 07-05-2024 09:20    | 07-05-2024 09:54    |
+| Constant - 50 users  | 1         | 02-05-2024 13:26    | 02-05-2024 13:57    |
+|                      | 2         | 15-05-2024 14:06    | 15-05-2024 14:38    |
+|                      | 3         | 07-05-2024 09:56    | 07-05-2024 10:39    |
+| Constant - 100 users | 1         | 02-05-2024 14:00    | 02-05-2024 14:40    |
+|                      | 2         | 06-05-2024 14:40    | 06-05-2024 15:30    |
+|                      | 3         | 07-05-2024 10:42    | 07-05-2024 11:33    |
+| Constant - 200 users | 1         | 16-05-2024 09:37    | 16-05-2024 10:09    |
+|                      | 2         | 06-05-2024 15:32    | 06-05-2024 16:13    |
+|                      | 3         | 07-05-2024 11:34    | 07-05-2024 12:11    |
+| Constant - 400 users | 1         | 02-05-2024 15:24    | 02-05-2024 15:55    |
+
+===== experiments_log.txt (80 baris pertama) =====
+Constant:
+02-05-2024 10:08: Started experiment with 0 users.
+02-05-2024 10:52: Stopped experiment with 0 users and retrieved data.
+02-05-2024 13:26: Started experiment with 50 users.
+02-05-2024 13:57: Stopped experiment with 50 users and retrieved data.
+02-05-2024 14:00: Started experiment with 100 users.
+02-05-2024 14:40: Stopped experiment with 100 users and retrieved data.
+02-05-2024 14:46: Started experiment with 200 users.
+02-05-2024 15:21: Stopped experiment with 200 users and retrieved data.
+02-05-2024 15:24: Started experiment with 400 users.
+02-05-2024 15:55: Stopped experiment with 400 users and retrieved data.
+06-05-2024 13:20: Started experiment with 0 users (round 2).
+06-05-2024 13:58: Stopped experiment with 0 users (round 2) and retrieved data.
+06-05-2024 14:02: Started experiment with 50 users (round 2).
+06-05-2024 14:38: Stopped experiment with 50 users (round 2) and retrieved data.
+06-05-2024 14:40: Started experiment with 100 users (round 2).
+06-05-2024 15:30: Stopped experiment with 100 users (round 2) and retrieved data.
+06-05-2024 15:32: Started experiment with 200 users (round 2).
+06-05-2024 16:13: Stopped experiment with 200 users (round 2) and retrieved data.
+06-05-2024 16:14: Started experiment with 400 users (round 2).
+06-05-2024 16:49: Stopped experiment with 400 users (round 2) and retrieved data.
+07-05-2024 09:20: Started experiment with 0 users (round 3).
+07-05-2024 09:54: Stopped experiment with 0 users (round 3) and retrieved data.
+07-05-2024 09:56: Started experiment with 50 users (round 3).
+07-05-2024 10:39: Stopped experiment with 50 users (round 3) and retrieved data.
+07-05-2024 10:42: Started experiment with 100 users (round 3).
+07-05-2024 11:33: Stopped experiment with 100 users (round 3) and retrieved data.
+07-05-2024 11:34: Started experiment with 200 users (round 3).
+07-05-2024 12:11: Stopped experiment with 200 users (round 3) and retrieved data.
+07-05-2024 12:13: Started experiment with 400 users (round 3).
+07-05-2024 13:08: Stopped experiment with 400 users (round 3) and retrieved data.
+
+Redoing invalidated experiments:
+15-05-2024 14:06: Started experiment with 50 users (round 2).
+15-05-2024 14:38: Stopped experiment with 50 users (round 2) and retrieved data.
+16-05-2024 09:37: Started experiment with 200 users (round 1).
+
+Linear:
+22-05-2024 15:13: Started round 1 experiment.
+22-05-2024 15:46: Reached 100 users.
+22-05-2024 15:56: Finished round 1 and extracted last 45 minutes of data.
+
+22-05-2024 16:05: Started round 2 experiment.
+22-05-2024 16:38: Reached 100 users.
+22-05-2024 16:48: Finished round 2 and extracted last 45 minutes of data.
+
+23-05-2024 09:58: Started round 3 experiment
+23-05-2024 10:31: Reached 100 users.
+23-05-2024 10:41: Finished round 3 and extracted last 45 minutes of data.
+
+Direct round 1:
+[2024-05-23 13:01:28] Load scaler started
+[2024-05-23 13:02:58] Scaling cpu-stress-deployment to 3 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:04:29] Scaling cpu-stress-deployment to 5 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:05:59] Scaling cpu-stress-deployment to 7 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:07:29] Scaling cpu-stress-deployment to 9 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:08:59] Scaling cpu-stress-deployment to 11 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:10:29] Scaling cpu-stress-deployment to 13 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:11:59] Scaling cpu-stress-deployment to 15 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:13:30] Scaling cpu-stress-deployment to 17 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:15:00] Scaling cpu-stress-deployment to 19 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:16:30] Scaling cpu-stress-deployment to 21 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:18:00] Scaling cpu-stress-deployment to 23 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:19:30] Scaling cpu-stress-deployment to 25 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:21:01] Scaling cpu-stress-deployment to 27 replicas...
+deployment.apps/cpu-stress-deployment scaled
+[2024-05-23 13:22:31] Scaling cpu-stress-deployment to 29 replicas...
+deployment.apps/cpu-stress-deployment scaled
+
+===== label series Understanding the Energy Consumption of Cloud-native Software Systems v4/constant/0_users_round_1/node_rapl_package_joules_total.json =====
+{"__name__": "node_rapl_package_joules_total", "index": "0", "instance": "192.168.1.109:9100", "job": "baremetal_node_exporter", "path": "/sys/class/powercap/intel-rapl:0"}  | n_nilai=180
+{"__name__": "node_rapl_package_joules_total", "index": "0", "instance": "192.168.1.110:9100", "job": "baremetal_node_exporter", "path": "/sys/class/powercap/intel-rapl:0"}  | n_nilai=180
+{"__name__": "node_rapl_package_joules_total", "index": "0", "instance": "192.168.1.111:9100", "job": "baremetal_node_exporter", "path": "/sys/class/powercap/intel-rapl:0"}  | n_nilai=180
+{"__name__": "node_rapl_package_joules_total", "index": "0", "instance": "192.168.1.112:9100", "job": "baremetal_node_exporter", "path": "/sys/class/powercap/intel-rapl:0"}  | n_nilai=180
+{"__name__": "node_rapl_package_joules_total", "index": "0", "instance": "192.168.1.113:9100", "job": "baremetal_node_exporter", "path": "/sys/class/powercap/intel-rapl:0"}  | n_nilai=180
+{"__name__": "node_rapl_package_joules_total", "index": "0", "instance": "192.168.1.114:9100", "job": "baremetal_node_exporter", "path": "/sys/class/powercap/intel-rapl:0"}  | n_nilai=180
+
+===== catatan percobaan =====
+catatan
+ok    21
+
+===== jumlah percobaan per pola x pengguna =====
+pola_beban  pengguna
+constant    0.0         3
+            50.0        3
+            100.0       3
+            200.0       3
+            400.0       3
