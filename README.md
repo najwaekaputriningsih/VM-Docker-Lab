@@ -1,6 +1,6 @@
 # VM-Docker Lab
 
-Pengujian otomatis dan dashboard analisis untuk membandingkan **konsumsi energi listrik** dan **waktu tanggap** layanan web pada mesin virtual (VirtualBox) dan kontainer Docker. Proyek ini adalah produk skripsi.
+Pengujian otomatis dan dashboard analisis untuk membandingkan **konsumsi energi listrik** dan **waktu tanggap** layanan web pada mesin virtual (VirtualBox) dan kontainer Docker. Proyek ini adalah produk METOPEN.
 
 ## Tampilan Dashboard
 
