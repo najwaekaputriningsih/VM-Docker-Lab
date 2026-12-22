@@ -4,6 +4,14 @@ Pengujian otomatis dan dashboard analisis untuk membandingkan **konsumsi energi 
 
 ## Tampilan Dashboard
 
+![Ringkasan](Picture/1-ringkasan.png)
+
+![Energi](Picture/2-energi.png)
+
+![Waktu tanggap](Picture/4-waktu-tanggap.png)
+
+![Uji statistik](Picture/6-uji-statistik.png)
+
 ## Fitur
 
 - Menjalankan 90 percobaan otomatis dengan urutan acak
